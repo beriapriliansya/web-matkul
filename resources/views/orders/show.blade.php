@@ -8,7 +8,7 @@
             <p class="text-sm text-neutral-500">No. Invoice</p>
             <h1 class="text-3xl font-mono font-bold text-amber-700">#{{ $order->invoice_number }}</h1>
         </div>
-        
+
         <div>
             @if($order->status == 'pending')
                 <span class="bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full font-bold">Menunggu Pembayaran</span>
@@ -29,9 +29,9 @@
         </div>
 
         <h2 class="text-xl font-bold mb-4">Instruksi Pembayaran</h2>
-        
+
         <div class="flex flex-col md:flex-row gap-6 items-center">
-            
+
             <div class="w-full md:w-1/3 flex justify-center bg-neutral-50 p-4 rounded-lg">
                 @if($order->payment_method == 'qris')
                     <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/QR_code_for_mobile_English_Wikipedia.svg/1200px-QR_code_for_mobile_English_Wikipedia.svg.png" class="w-32 h-32 object-contain">
@@ -44,7 +44,7 @@
             </div>
 
             <div class="w-full md:w-2/3 space-y-4">
-                
+
                 <div>
                     <p class="text-sm text-neutral-500 mb-1">Silakan transfer ke:</p>
                     <p class="text-2xl font-bold font-mono tracking-wider">
@@ -81,7 +81,7 @@
         </div>
 
         <div class="mt-6 bg-neutral-50 p-4 rounded-lg text-center text-sm">
-            Sudah melakukan pembayaran? 
+            Sudah melakukan pembayaran?
             <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20sudah%20bayar%20invoice%20{{ $order->invoice_number }}" target="_blank" class="text-green-600 font-bold hover:underline">
                 Konfirmasi via WhatsApp ➜
             </a>

@@ -3,7 +3,7 @@
 @section('content')
 
 @if(session('success'))
-    <div class="max-w-6xl mx-auto px-4 mt-6 mb-12"> 
+    <div class="max-w-6xl mx-auto px-4 mt-6 mb-12">
         <div class="bg-green-100 border border-green-400 text-green-800 px-4 py-3 rounded-lg flex justify-between items-center shadow-sm">
             <div>
                 <strong class="font-bold">Berhasil!</strong>
@@ -35,9 +35,9 @@
         </div>
 
         <div>
-            <img src="https://images.unsplash.com/photo-1510627498534-cf7e9002facc?w=1000"
-                 class="rounded-3xl shadow-xl object-cover w-full h-96">
-        </div>
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1000"
+         class="rounded-3xl shadow-xl object-cover w-full h-96">
+    </div>
     </div>
 </section>
 

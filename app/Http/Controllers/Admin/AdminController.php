@@ -11,10 +11,10 @@ class AdminController extends Controller
 {
     public function index()
     {
-        $product_count  = Product::count();
+        // Data ini dikirim ke dashboard.blade.php
+        $product_count = Product::count();
         $category_count = Category::count();
-        
-        $recent_orders = Order::with('user')->latest()->take(10)->get();
+        $recent_orders = Order::latest()->take(5)->get();
 
         return view('admin.dashboard', compact('product_count', 'category_count', 'recent_orders'));
     }
