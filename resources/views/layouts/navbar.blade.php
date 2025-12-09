@@ -43,6 +43,12 @@
                            class="text-xs font-bold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-1.5 rounded-lg hover:bg-amber-100 transition">
                             + Kelola Menu
                         </a>
+
+                        <a href="{{ route('admin.broadcast.index') }}"
+                           class="text-xs font-bold text-amber-700 bg-amber-50 border border-amber-200 px-3 py-1.5 rounded-lg hover:bg-amber-100 transition">
+                           Broadcast WA
+                        </a>
+
                         <a href="{{ route('admin.dashboard') }}" class="text-neutral-700 hover:text-amber-700 font-bold">
                             Dashboard
                         </a>
